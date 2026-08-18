@@ -1,7 +1,7 @@
 import org.nasdanika.capability.CapabilityFactory;
 import org.nasdanika.models.governance.ai.capability.AiEPackageResourceSetCapabilityFactory;
 
-module org.nasdanika.models.governance.ai.Ai {
+module org.nasdanika.models.governance.ai {
 	
 	exports org.nasdanika.models.governance.ai;
 	exports org.nasdanika.models.governance.ai.impl;
@@ -9,7 +9,7 @@ module org.nasdanika.models.governance.ai.Ai {
 	
 	requires transitive org.eclipse.emf.ecore;
 	requires transitive org.eclipse.emf.common;
-	requires transitive org.nasdanika.capability;
+	requires transitive org.nasdanika.models.threat;
 		
 	provides CapabilityFactory with 
 		AiEPackageResourceSetCapabilityFactory;
