@@ -1,0 +1,131 @@
+<mxfile compressed="false" host="Electron">
+  <diagram id="8434be78-2b29-423d-824f-b07b39487e9d" name="ai">
+    <mxGraphModel dx="2866" dy="2603" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="ModelAsset" link="references/eClassifiers/ModelAsset/index.html" id="631a0989-5ce8-4345-b0c3-502ddaaa98be">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="1019.9976092920015" y="49.99911487754798" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ModelCard" link="references/eClassifiers/ModelCard/index.html" id="4aaa91d8-e0c7-413b-840c-a61f3786f40c">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="747" y="270" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ImpactAssessment" link="references/eClassifiers/ImpactAssessment/index.html" id="81113fc5-b40d-4de0-bbf4-dcdb2f01da3f">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="747.0033890608871" y="110" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="OversightMode" link="references/eClassifiers/OversightMode/index.html" id="59fb8efb-c25e-49ed-b2ee-00fbcc70bdb0">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="910" y="150.0008508120041" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="2a828c72-a9e6-4d7c-a30d-1145f56727e6" edge="1" parent="1" source="59fb8efb-c25e-49ed-b2ee-00fbcc70bdb0" target="59fb8efb-c25e-49ed-b2ee-00fbcc70bdb0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="AiActActorRole" link="references/eClassifiers/AiActActorRole/index.html" id="5682b707-45a0-4341-b501-160d74821fa7">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="910" y="230.00245154850802" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="e92d2799-055f-4471-9b51-0c8e164c59ce" edge="1" parent="1" source="5682b707-45a0-4341-b501-160d74821fa7" target="5682b707-45a0-4341-b501-160d74821fa7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="Evaluation" link="references/eClassifiers/Evaluation/index.html" id="8e5add8f-6017-4c8b-a4e0-ea21ef3243e4">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="747" y="310.0023337639044" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="TelemetryEvidence" link="references/eClassifiers/TelemetryEvidence/index.html" id="106be21d-39d4-4b32-9a8d-d2bab27bc48f">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="746.9988442904954" y="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="AiRiskCategory" link="references/eClassifiers/AiRiskCategory/index.html" id="5da252d4-322b-408e-bb85-5d1e7f7eb7e3">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="910.0030262289323" y="310" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="a6820f38-dac2-49c9-ae12-26e86b3264fd" edge="1" parent="1" source="5da252d4-322b-408e-bb85-5d1e7f7eb7e3" target="5da252d4-322b-408e-bb85-5d1e7f7eb7e3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="AIRisk" link="references/eClassifiers/AIRisk/index.html" id="f622c66b-0ebc-4883-9367-cb66e66488a7">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="746.9965206214246" y="230" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="AISystem" link="references/eClassifiers/AISystem/index.html" id="898001bf-c89c-4b35-93a8-52717fc06692">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="949.9985074111057" y="-40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="models" link="references/eClassifiers/AISystem/references/eStructuralFeatures/models/index.html" id="38b041cf-6329-41ec-b962-9b9abb4b15f1">
+          <mxCell edge="1" parent="1" source="898001bf-c89c-4b35-93a8-52717fc06692" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;startFill=1" target="631a0989-5ce8-4345-b0c3-502ddaaa98be">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="EvaluationKind" link="references/eClassifiers/EvaluationKind/index.html" id="a6123c16-1a5a-4cb1-a56c-2a7e3e71073a">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="910" y="190.0048911156096" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="2586961d-a651-4c99-bdee-a0c871ab7b91" edge="1" parent="1" source="a6123c16-1a5a-4cb1-a56c-2a7e3e71073a" target="a6123c16-1a5a-4cb1-a56c-2a7e3e71073a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="IncidentStatus" link="references/eClassifiers/IncidentStatus/index.html" id="5a07311a-cb0b-476a-a26c-6a2742cc82fb">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="910" y="110" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="79643dc0-e009-4dcd-929b-cab9f279dd7e" edge="1" parent="1" source="5a07311a-cb0b-476a-a26c-6a2742cc82fb" target="5a07311a-cb0b-476a-a26c-6a2742cc82fb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="DatasetAsset" link="references/eClassifiers/DatasetAsset/index.html" id="c95e65b2-f50a-4439-a70a-ea5ce39acd7c">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="870.0025290406221" y="50" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="datasets" link="references/eClassifiers/AISystem/references/eStructuralFeatures/datasets/index.html" id="4f08410b-42db-409f-9c88-0bf839d94643">
+          <mxCell edge="1" parent="1" source="898001bf-c89c-4b35-93a8-52717fc06692" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1;startArrow=diamondThin;startFill=1" target="c95e65b2-f50a-4439-a70a-ea5ce39acd7c">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Incident" link="references/eClassifiers/Incident/index.html" id="9bd772b7-ee6d-4919-9c46-5cab586d08a0">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="746.9950817194208" y="-40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="system" link="references/eClassifiers/Incident/references/eStructuralFeatures/system/index.html" id="0bdcfe84-f508-4c38-b598-835b61d527bf">
+          <mxCell edge="1" parent="1" source="9bd772b7-ee6d-4919-9c46-5cab586d08a0" style="rounded=0;orthogonalLoop=1;jettySize=1;html=1" target="898001bf-c89c-4b35-93a8-52717fc06692">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="ImpactAssessmentKind" link="references/eClassifiers/ImpactAssessmentKind/index.html" id="e03b3ac1-e4ff-4d5a-b9ef-1dee1bdfd578">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="140" x="910" y="350" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1549049b-3e63-49aa-b101-2196f6d75f25" edge="1" parent="1" source="e03b3ac1-e4ff-4d5a-b9ef-1dee1bdfd578" target="e03b3ac1-e4ff-4d5a-b9ef-1dee1bdfd578">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="AiActRiskTier" link="references/eClassifiers/AiActRiskTier/index.html" id="fec5785d-bace-48b3-aa97-0d398dcd8640">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="120" x="910" y="270" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="1049560b-20f0-4162-9284-4c270ea118ee" edge="1" parent="1" source="fec5785d-bace-48b3-aa97-0d398dcd8640" target="fec5785d-bace-48b3-aa97-0d398dcd8640">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="HumanOversightControl" link="references/eClassifiers/HumanOversightControl/index.html" id="4354c6ab-63bb-4a8e-a02a-72819f0121ad">
+          <mxCell parent="1" vertex="1">
+            <mxGeometry height="30" width="147" x="747.0000000000001" y="190" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
