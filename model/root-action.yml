@@ -14,6 +14,6 @@ app.Action:
               content.Resource: classpath://org/nasdanika/models/app/gen/search.html
   navigation:
     - app.Action:
-        location: https://github.com/Nasdanika-Models/ai
+        location: https://github.com/Nasdanika-Models/ai-governance/
         icon: fab fa-github
         text: Sources
